@@ -1,0 +1,8 @@
+# 仅忽略模块产物；local.properties 使用根目录规则
+build/
+.cxx/
+.externalNativeBuild/
+/local.properties
+*.iml
+.gradle/
+.idea/
